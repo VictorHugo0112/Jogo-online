@@ -1,5 +1,3 @@
-# Jogo-online
-
 # ZONA ZERO
 
 **A multiplayer survival game built with JavaScript and Node.js.**
